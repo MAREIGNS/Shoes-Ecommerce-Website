@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - shoes</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/shoes.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Admin.css" asp-append-version="true" />
+</head>
+<body>
+   
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" asp-controller="Shoes" asp-action="Index" >
+                    <i class="fas fa-shoe-prints me-2"></i>StepStyle
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" asp-action="Index" asp-controller="Shoes">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                Categories
+                            </a>
+                            <ul class="dropdown-menu">
+                            <li><a class="dropdown-item"  asp-controller="Shoes" asp-action="Running"> Running</a></li>
+                            <li><a class="dropdown-item"  asp-controller="Shoes" asp-action="Casual">Casual</a></li>
+                            <li><a class="dropdown-item"  asp-controller="Shoes" asp-action="Sports">Sports</a></li>
+                            <li><a class="dropdown-item"  asp-controller="Shoes" asp-action="Formal">Formal</a></li>
+                            </ul>
+                        </li>
+                        @if (Context.Session.GetInt32("UserId") != null)
+                            {
+
+                                 <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                @Context.Session.GetString("UserName") 
+                            </a>
+                            <ul class="dropdown-menu">
+                            <li>  <a asp-action="Logout" asp-controller="Users" class="btn btn-danger">Logout</a></li>
+                                @if (@Context.Session.GetString("UserName") == "Admin")
+                                {
+                                    <li class="nav-item">
+                                        <a class="nav-link" asp-action="Admin_Dashboard" asp-controller="Shoes">Dashboard</a>
+                                    </li>
+                                }
+                                else
+                                {
+                                    
+                                <li class="nav-item">
+                                    <a class="nav-link" asp-action="Index" asp-controller="Orders">Dashboard</a>
+                                </li>
+                                }
+                        
+                        </ul>
+                        </li>
+
+                              
+                            }else{
+                                <li class="nav-item">
+                                    <a class="nav-link" asp-action="Login" asp-controller="Users">Login</a>
+                                </li>
+                            }
+
+                       
+                        <li class="nav-item">
+                            <a class="nav-link position-relative" href="cart.html">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-badge">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+    
+   
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+
+
+    <footer class="py-3 my-4 "> 
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+            <li class="nav-item"><a asp-controller="Shoes" asp-action="Index" class="nav-link px-2 text-body-secondary">Home</a></li> 
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Features</a></li>
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Pricing</a></li> 
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li>
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li> </ul> <p class="text-center text-body-secondary">© 2025 Company, Inc</p> </footer>
+    <script src="~/js/main.js"></script>
+    <script src="~/js/products.js"></script>
+    @* <script src="~/js/animations.js"></script>
+    <script src="~/js/auth.js"></script>
+      <script src="~/js/cart-page.js"></script>
+    <script src="~/js/script.js"></script>
+    <script src="~/js/cart.js"></script> *@
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

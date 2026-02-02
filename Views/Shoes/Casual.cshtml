@@ -1,0 +1,39 @@
+﻿@model IEnumerable<shoes.Models.Shoe>
+@{
+    ViewData["Title"] = "Casual";
+}
+<section class="py-5 bg-white" id="products">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="mb-3">Casual Products</h2>
+            <p class="text-muted">Our Casual category Shoes</p>
+        </div>
+        @* //Products *@
+
+        <div class="row g-4" id="productsContainer">
+            @foreach (var item in Model)
+            {
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="product-card-img">
+                            <img src="/@Html.DisplayFor(modelItem => item.Image)" alt="Air Max Pro Runner">
+                            <span class="product-badge"> @Html.DisplayFor(modelItem => item.Badge)</span>
+                        </div>
+                        <div class="product-card-body">
+                            <div class="product-category"> @Html.DisplayFor(modelItem => item.Category)</div>
+                            <h3 class="product-title"> @Html.DisplayFor(modelItem => item.Description)</h3>
+                            <div class="product-price">
+                                $ @Html.DisplayFor(modelItem => item.Price)
+                                <span class="product-price-old">$ @Html.DisplayFor(modelItem => item.OldPrice)</span>
+                            </div>
+                            <button class="btn btn-primary w-100" onclick="event.stopPropagation(); viewProduct(1)">
+                                <a asp-controller="Shoes" asp-action="Details" asp-route-id="@item.ShoeId"> View Details</a>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+        @* //Products *@
+    </div>
+</section>

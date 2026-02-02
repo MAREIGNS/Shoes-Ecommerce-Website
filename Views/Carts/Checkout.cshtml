@@ -1,0 +1,138 @@
+﻿@model IEnumerable<shoes.Models.Cart>
+
+@{
+    ViewData["Title"] = "Checkout";
+
+    // Calculate totals
+    decimal subtotal = Model.Sum(i => i.Shoe.Price * i.Quantity.GetValueOrDefault());
+    decimal shipping = Model.Any() ? 9.99m : 0;
+    decimal tax = subtotal * 0.05m;
+    decimal total = subtotal + shipping + tax;
+}
+
+
+<section class="py-5">
+    <div class="container">
+        <h1 class="mb-4">Checkout</h1>
+
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <form asp-controller="Orders" asp-action="PlaceOrder" method="post">
+                    <div class="dashboard-card mb-4">
+                        <h4 class="mb-4">Shipping Information</h4>
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">First Name *</label>
+                                <input type="text" name="firstName" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Last Name *</label>
+                                <input type="text" name="lastName" class="form-control" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Email Address *</label>
+                                <input type="email" name="email" class="form-control" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Phone Number *</label>
+                                <input type="tel" name="phone" class="form-control" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Street Address *</label>
+                                <input type="text" name="address" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">City *</label>
+                                <input type="text" name="city" class="form-control" required>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label">State *</label>
+                                <input type="text" name="state" class="form-control" required>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label">ZIP Code *</label>
+                                <input type="text" name="zip" class="form-control" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card mb-4">
+                        <h4 class="mb-4">Payment Information</h4>
+
+                        <div class="row g-3">
+                            <div class="col-12">
+                                <label class="form-label">Card Number *</label>
+                                <input type="text" name="cardNumber" class="form-control" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Expiry Date *</label>
+                                <input type="text" name="expiryDate" class="form-control" placeholder="MM/YY" maxlength="5" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">CVV *</label>
+                                <input type="text" name="cvv" class="form-control" placeholder="123" maxlength="3" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Cardholder Name *</label>
+                                <input type="text" name="cardHolder" class="form-control" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg w-100">
+                        Place Order <i class="fas fa-lock ms-2"></i>
+                    </button>
+                </form>
+
+            </div>
+
+            <div class="col-lg-4">
+                <div class="order-summary">
+                    <h4 class="mb-4">Order Summary</h4>
+
+                    <div class="mb-4">
+                        @foreach (var item in Model)
+                        {
+                            <div class="d-flex justify-content-between mb-2">
+                                <div>
+                                    <strong>@item.Shoe.Name</strong><br />
+                                    Size: @item.Size | Color: @item.Color<br />
+                                    Qty: @item.Quantity
+                                </div>
+                                <div>
+                                    $@(item.Shoe.Price* item.Quantity.GetValueOrDefault())
+                                </div>
+                            </div>
+                        }
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span>$@subtotal</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Shipping:</span>
+                        <span>$@shipping</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Tax:</span>
+                        <span>$@tax</span>
+                    </div>
+
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span>$@total</span>
+                    </div>
+
+                    <a asp-controller="Cart" asp-action="Index" class="btn btn-outline w-100 mt-3">
+                        <i class="fas fa-arrow-left me-2"></i>Back to Cart
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>

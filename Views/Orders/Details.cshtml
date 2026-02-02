@@ -1,0 +1,81 @@
+﻿@model shoes.Models.Order
+
+@{
+    ViewData["Title"] = "Order Details";
+}
+
+<section class="py-5" style="background: #f8f9fa;">
+    <div class="container">
+        <h1 class="mb-4 text-center">Order Details</h1>
+
+        <!-- Order Info Card -->
+        <div class="card mb-4 shadow-sm" style="border-radius: 15px;">
+            <div class="card-body">
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <h5 class="mb-2">Order Number:</h5>
+                        <p class="fw-bold">@Model.OrderNumber</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <h5 class="mb-2">Order Date:</h5>
+                        <p class="fw-bold">@Model.OrderDate?.ToString("MMMM dd, yyyy")</p>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <h5 class="mb-2">Customer Name:</h5>
+                        <p>@Model.CustomerName</p>
+                        <h5 class="mb-2">Email:</h5>
+                        <p>@Model.CustomerEmail</p>
+                        <h5 class="mb-2">Phone:</h5>
+                        <p>@Model.CustomerPhone</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h5 class="mb-2">Shipping Address:</h5>
+                        <p>@Model.ShippingAddress</p>
+                        <h5 class="mb-2">Order Status:</h5>
+                        <p class="badge bg-@((Model.Status == "Completed") ? "success" : "warning")">@Model.Status</p>
+                        <h5 class="mb-2">Payment Status:</h5>
+                        <p class="badge bg-@((Model.PaymentStatus == "Paid") ? "success" : "danger")">@Model.PaymentStatus</p>
+                    </div>
+                </div>
+
+                <!-- Payment Summary -->
+                <div class="row mt-4">
+                    <div class="col-md-3">
+                        <h6>Subtotal:</h6>
+                        <p>$@Model.Subtotal</p>
+                    </div>
+                    <div class="col-md-3">
+                        <h6>Shipping:</h6>
+                        <p>$@Model.ShippingCost</p>
+                    </div>
+                    <div class="col-md-3">
+                        <h6>Tax:</h6>
+                        <p>$@Model.Tax</p>
+                    </div>
+                    <div class="col-md-3">
+                        <h6>Total:</h6>
+                        <p class="fw-bold">$@Model.Total</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="mt-4 d-flex justify-content-between">
+            <a asp-action="Index" class="btn btn-outline-primary">
+                <i class="fas fa-arrow-left me-1"></i> Back to Orders
+            </a>
+           
+        </div>
+    </div>
+</section>
+
+<style>
+    .badge {
+        font-size: 0.9rem;
+        padding: 0.5em 1em;
+    }
+</style>

@@ -1,0 +1,693 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "J:\\Coding\\ASP Projects\\shoes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shared\\adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shared\\adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\viewuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\viewuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\vieworders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\vieworders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\controllers\\shoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:controllers\\shoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\models\\shoe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:models\\shoe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\admin_dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\admin_dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\sports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\sports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\running.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\running.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\users\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\users\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\orders\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\orders\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\carts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\carts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\carts\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\carts\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\controllers\\cartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:controllers\\cartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\carts\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\carts\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\casual.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\casual.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\views\\shoes\\formal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:views\\shoes\\formal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|j:\\coding\\asp projects\\shoes\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF231EE-BE8F-46FC-ACE9-40CD80196966}|shoes.csproj|solutionrelative:models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 31,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Create.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T16:02:27.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Details.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "Views\\Users\\Details.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:56:13.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Delete.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAuwDwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:55:37.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:47:08.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ViewOrders.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\ViewOrders.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\ViewOrders.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\ViewOrders.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\ViewOrders.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwCUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:42:38.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewUser.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\ViewUser.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\ViewUser.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\ViewUser.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\ViewUser.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwCgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:30:36.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminLayout.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shared\\AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\AdminLayout.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shared\\AdminLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T15:02:43.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Admin.css",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\wwwroot\\css\\Admin.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Admin.css",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\wwwroot\\css\\Admin.css",
+              "RelativeToolTip": "wwwroot\\css\\Admin.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-17T14:56:25.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAlwBwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T15:59:48.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\Edit.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T15:50:01.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\Delete.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T15:48:16.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\Create.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Create.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T15:45:39.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Shoe.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Models\\Shoe.cs",
+              "RelativeDocumentMoniker": "Models\\Shoe.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Models\\Shoe.cs",
+              "RelativeToolTip": "Models\\Shoe.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA7wCMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T15:43:25.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Admin_Dashboard.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Admin_Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\Admin_Dashboard.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Admin_Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\Admin_Dashboard.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAwEIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T15:41:34.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Orders\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Orders\\Details.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Orders\\Details.cshtml",
+              "RelativeToolTip": "Views\\Orders\\Details.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T22:03:20.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Orders\\Index.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwDwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T21:52:26.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Carts\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Carts\\Index.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Carts\\Index.cshtml",
+              "RelativeToolTip": "Views\\Carts\\Index.cshtml",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAQwMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T21:51:08.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Models\\OrderItem.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Models\\OrderItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:39:10.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Order.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:37:59.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Orders\\Success.cshtml",
+              "RelativeDocumentMoniker": "Views\\Orders\\Success.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Orders\\Success.cshtml",
+              "RelativeToolTip": "Views\\Orders\\Success.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwCgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T21:37:20.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAUwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:35:14.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Carts\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Carts\\Checkout.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Carts\\Checkout.cshtml",
+              "RelativeToolTip": "Views\\Carts\\Checkout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T21:26:47.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Carts\\Cart.cshtml",
+              "RelativeDocumentMoniker": "Views\\Carts\\Cart.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Carts\\Cart.cshtml",
+              "RelativeToolTip": "Views\\Carts\\Cart.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAowFUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T20:49:03.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CartsController.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Controllers\\CartsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartsController.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Controllers\\CartsController.cs",
+              "RelativeToolTip": "Controllers\\CartsController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowGgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T20:27:52.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Models\\Cart.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Models\\Cart.cs",
+              "RelativeToolTip": "Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T20:26:09.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Users\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Login.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Users\\Login.cshtml",
+              "RelativeToolTip": "Views\\Users\\Login.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T20:05:15.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Users\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Register.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Users\\Register.cshtml",
+              "RelativeToolTip": "Views\\Users\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T19:38:38.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Controllers\\UsersController.cs*",
+              "RelativeToolTip": "Controllers\\UsersController.cs*",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAYwKQAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T19:32:35.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Sports.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Sports.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\Sports.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Sports.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\Sports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T19:09:43.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Formal.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Formal.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\Formal.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Formal.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\Formal.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T19:09:31.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Casual.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Casual.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\Casual.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Casual.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\Casual.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T19:09:18.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Running.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Running.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\Running.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Running.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\Running.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T18:57:34.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\Details.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Details.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\Details.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwEoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T18:35:13.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shoes\\Index.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shoes\\Index.cshtml",
+              "RelativeToolTip": "Views\\Shoes\\Index.cshtml",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAuwFIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T18:04:25.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T18:02:50.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "site.css",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-15T18:00:58.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShoesController.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Controllers\\ShoesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ShoesController.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Controllers\\ShoesController.cs",
+              "RelativeToolTip": "Controllers\\ShoesController.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAUwPMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T17:57:38.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T17:46:30.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T17:45:29.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "J:\\Coding\\ASP Projects\\shoes\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\AppDbContext.cs",
+              "ToolTip": "J:\\Coding\\ASP Projects\\shoes\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwB0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T17:45:02.025Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
